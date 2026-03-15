@@ -4,11 +4,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=doulaye12&label=Profile%20views&color=0e75b6&style=flat" alt="doulaye12" /> </p>
 
-- 🔭 I’m currently working on **my portfolio**
+- 🔭 I’m currently working on **my portfolio** available at [https://portfolio-layemangane.vercel.app/](https://portfolio-layemangane.vercel.app/)
 
 - 🌱 I’m currently learning **Python, IA agentic**
 
-- 👨‍💻 All of my projects are available at [https://portfolio-layemangane.vercel.app/](https://portfolio-layemangane.vercel.app/)
+- 👨‍💻 All of my projects
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
